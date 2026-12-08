@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}LoadShift — maintenance{% endblock %}
+{% block content %}
+<header class="page-head">
+  <div>
+    <p class="eyebrow">Phase 2 · RL first</p>
+    <h1>Replace now, or keep monitoring?</h1>
+    <p id="maint-sub">TensorFlow DQN vs RMS threshold on NASA IMS run-to-failure bearings.</p>
+  </div>
+</header>
+
+<section class="controls-row">
+  <label>
+    Episode
+    <select id="episode-select"></select>
+  </label>
+</section>
+
+<section class="metric-row" id="maint-metrics"></section>
+
+<section class="viz-block">
+  <h2>RMS trend · planned stops · replace points</h2>
+  <div id="maint-chart" class="chart-host tall" aria-label="Maintenance timeline"></div>
+  <div id="maint-legend" class="stat-note"></div>
+</section>
+
+<section class="viz-block">
+  <h2>Policy actions over time</h2>
+  <p class="hint" style="margin-top:0">Each bar is monitor (dim) vs replace (bright). Shows the agent deciding every step — not only the final replace mark.</p>
+  <div id="action-strips" class="action-strips" aria-label="Action strips"></div>
+</section>
+
+<section class="viz-block">
+  <h2>Why replace? · decision callouts</h2>
+  <div id="decision-callouts" class="decision-grid" aria-live="polite"></div>
+</section>
+
+<section class="viz-block">
+  <h2>RL preference · Q(replace) − Q(monitor)</h2>
+  <div id="qgap-chart" class="chart-host" aria-label="Q-gap preference curve"></div>
+  <div class="stat-note">Above zero means the DQN prefers replace. Crossings near the teal RL mark show timing intent.</div>
+</section>
+
+<section class="viz-block compact">
+  <h2>Transfer gate (CWRU → IMS)</h2>
+  <div id="transfer-box" class="stat-note"></div>
+</section>
+
+<section class="viz-block compact">
+  <h2>Leave-one-run comparison</h2>
+  <div id="compare-box" class="stat-note"></div>
+</section>
+
+<section class="viz-block compact">
+  <h2>RL ablations vs threshold</h2>
+  <div id="ablation-box" class="stat-note">Loading ablations…</div>
+</section>
+
+<section class="viz-block compact">
+  <h2>External RTF · XJTU-SY</h2>
+  <div id="xjtu-box" class="stat-note">Loading XJTU results…</div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='pages/maintenance.js') }}"></script>
+{% endblock %}

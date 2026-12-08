@@ -1,0 +1,1003 @@
+{
+  "protocol": "leave_one_load",
+  "channel": "DE",
+  "models": {
+    "yamnet": {
+      "correct": 36,
+      "total": 40,
+      "accuracy": 0.9,
+      "macro_f1": 0.8917857142857143,
+      "bootstrap_ci": {
+        "accuracy": 0.9,
+        "ci_low": 0.8,
+        "ci_high": 0.975,
+        "n": 40,
+        "n_boot": 2000
+      },
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          11,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          10
+        ]
+      ],
+      "labels": [
+        "healthy",
+        "inner_race",
+        "outer_race",
+        "ball_fault"
+      ],
+      "by_load": {
+        "0": {
+          "correct": 7,
+          "total": 10,
+          "accuracy": 0.7
+        },
+        "1": {
+          "correct": 10,
+          "total": 10,
+          "accuracy": 1.0
+        },
+        "2": {
+          "correct": 10,
+          "total": 10,
+          "accuracy": 1.0
+        },
+        "3": {
+          "correct": 9,
+          "total": 10,
+          "accuracy": 0.9
+        }
+      }
+    },
+    "stats": {
+      "correct": 27,
+      "total": 40,
+      "accuracy": 0.675,
+      "macro_f1": 0.7273809523809524,
+      "bootstrap_ci": {
+        "accuracy": 0.675,
+        "ci_low": 0.525,
+        "ci_high": 0.825,
+        "n": 40,
+        "n_boot": 2000
+      },
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ],
+        [
+          0,
+          2,
+          1,
+          9
+        ]
+      ],
+      "labels": [
+        "healthy",
+        "inner_race",
+        "outer_race",
+        "ball_fault"
+      ],
+      "by_load": {
+        "0": {
+          "correct": 6,
+          "total": 10,
+          "accuracy": 0.6
+        },
+        "1": {
+          "correct": 7,
+          "total": 10,
+          "accuracy": 0.7
+        },
+        "2": {
+          "correct": 6,
+          "total": 10,
+          "accuracy": 0.6
+        },
+        "3": {
+          "correct": 8,
+          "total": 10,
+          "accuracy": 0.8
+        }
+      }
+    },
+    "physics": {
+      "correct": 35,
+      "total": 40,
+      "accuracy": 0.875,
+      "macro_f1": 0.8960269865067466,
+      "bootstrap_ci": {
+        "accuracy": 0.875,
+        "ci_low": 0.75,
+        "ci_high": 0.975,
+        "n": 40,
+        "n_boot": 2000
+      },
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          8,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          12
+        ]
+      ],
+      "labels": [
+        "healthy",
+        "inner_race",
+        "outer_race",
+        "ball_fault"
+      ],
+      "by_load": {
+        "0": {
+          "correct": 8,
+          "total": 10,
+          "accuracy": 0.8
+        },
+        "1": {
+          "correct": 9,
+          "total": 10,
+          "accuracy": 0.9
+        },
+        "2": {
+          "correct": 9,
+          "total": 10,
+          "accuracy": 0.9
+        },
+        "3": {
+          "correct": 9,
+          "total": 10,
+          "accuracy": 0.9
+        }
+      }
+    }
+  },
+  "comparison": {
+    "primary": "yamnet_vs_physics",
+    "yamnet_minus_physics_correct": 1,
+    "yamnet_accuracy": 0.9,
+    "physics_accuracy": 0.875,
+    "stats_accuracy": 0.675,
+    "winner": "yamnet"
+  },
+  "mcnemar": {
+    "yamnet_vs_stats": {
+      "both_correct": 25,
+      "both_wrong": 2,
+      "a_only_correct": 11,
+      "b_only_correct": 2,
+      "discordant": 13,
+      "p_value": 0.0224609375,
+      "significant_0_05": true
+    },
+    "yamnet_vs_physics": {
+      "both_correct": 32,
+      "both_wrong": 1,
+      "a_only_correct": 4,
+      "b_only_correct": 3,
+      "discordant": 7,
+      "p_value": 1.0,
+      "significant_0_05": false
+    }
+  },
+  "by_size_load": [
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.0,
+      "load_hp": 0,
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.0,
+      "load_hp": 1,
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.0,
+      "load_hp": 2,
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.0,
+      "load_hp": 3,
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.007,
+      "load_hp": 0,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.007,
+      "load_hp": 1,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.007,
+      "load_hp": 2,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.007,
+      "load_hp": 3,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.014,
+      "load_hp": 0,
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.014,
+      "load_hp": 1,
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.014,
+      "load_hp": 2,
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.014,
+      "load_hp": 3,
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.021,
+      "load_hp": 0,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.021,
+      "load_hp": 1,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.021,
+      "load_hp": 2,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "physics",
+      "fault_size_in": 0.021,
+      "load_hp": 3,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.0,
+      "load_hp": 0,
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.0,
+      "load_hp": 1,
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.0,
+      "load_hp": 2,
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.0,
+      "load_hp": 3,
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.007,
+      "load_hp": 0,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.007,
+      "load_hp": 1,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.007,
+      "load_hp": 2,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.007,
+      "load_hp": 3,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.014,
+      "load_hp": 0,
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.014,
+      "load_hp": 1,
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.014,
+      "load_hp": 2,
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.014,
+      "load_hp": 3,
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.021,
+      "load_hp": 0,
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.021,
+      "load_hp": 1,
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.021,
+      "load_hp": 2,
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "model_name": "stats",
+      "fault_size_in": 0.021,
+      "load_hp": 3,
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.0,
+      "load_hp": 0,
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.0,
+      "load_hp": 1,
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.0,
+      "load_hp": 2,
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.0,
+      "load_hp": 3,
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.007,
+      "load_hp": 0,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.007,
+      "load_hp": 1,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.007,
+      "load_hp": 2,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.007,
+      "load_hp": 3,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.014,
+      "load_hp": 0,
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.014,
+      "load_hp": 1,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.014,
+      "load_hp": 2,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.014,
+      "load_hp": 3,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.021,
+      "load_hp": 0,
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.021,
+      "load_hp": 1,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.021,
+      "load_hp": 2,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    {
+      "model_name": "yamnet",
+      "fault_size_in": 0.021,
+      "load_hp": 3,
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    }
+  ],
+  "cost_metrics": {
+    "physics": {
+      "by_true_label": {
+        "healthy": {
+          "n": 4,
+          "recall": 1.0,
+          "misses": 0
+        },
+        "inner_race": {
+          "n": 12,
+          "recall": 0.9166666666666666,
+          "misses": 1
+        },
+        "outer_race": {
+          "n": 12,
+          "recall": 0.6666666666666666,
+          "misses": 4
+        },
+        "ball_fault": {
+          "n": 12,
+          "recall": 1.0,
+          "misses": 0
+        }
+      },
+      "healthy_false_alarms": 0,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy": 0,
+      "fault_missed_as_healthy_rate": 0.0
+    },
+    "stats": {
+      "by_true_label": {
+        "healthy": {
+          "n": 4,
+          "recall": 1.0,
+          "misses": 0
+        },
+        "inner_race": {
+          "n": 12,
+          "recall": 0.5,
+          "misses": 6
+        },
+        "outer_race": {
+          "n": 12,
+          "recall": 0.6666666666666666,
+          "misses": 4
+        },
+        "ball_fault": {
+          "n": 12,
+          "recall": 0.75,
+          "misses": 3
+        }
+      },
+      "healthy_false_alarms": 0,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy": 0,
+      "fault_missed_as_healthy_rate": 0.0
+    },
+    "yamnet": {
+      "by_true_label": {
+        "healthy": {
+          "n": 4,
+          "recall": 0.75,
+          "misses": 1
+        },
+        "inner_race": {
+          "n": 12,
+          "recall": 0.9166666666666666,
+          "misses": 1
+        },
+        "outer_race": {
+          "n": 12,
+          "recall": 1.0,
+          "misses": 0
+        },
+        "ball_fault": {
+          "n": 12,
+          "recall": 0.8333333333333334,
+          "misses": 2
+        }
+      },
+      "healthy_false_alarms": 1,
+      "healthy_false_alarm_rate": 0.25,
+      "fault_missed_as_healthy": 0,
+      "fault_missed_as_healthy_rate": 0.0
+    }
+  },
+  "abstain_operating_curve": [
+    {
+      "model_name": "physics",
+      "n": 40,
+      "threshold": 0.4,
+      "min_margin": 0.1,
+      "coverage": 0.95,
+      "selective_accuracy": 0.868421052631579,
+      "n_decided": 38,
+      "n_abstain": 2,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "physics",
+      "n": 40,
+      "threshold": 0.5,
+      "min_margin": 0.1,
+      "coverage": 0.9,
+      "selective_accuracy": 0.8611111111111112,
+      "n_decided": 36,
+      "n_abstain": 4,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "physics",
+      "n": 40,
+      "threshold": 0.55,
+      "min_margin": 0.1,
+      "coverage": 0.875,
+      "selective_accuracy": 0.8857142857142857,
+      "n_decided": 35,
+      "n_abstain": 5,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "physics",
+      "n": 40,
+      "threshold": 0.6,
+      "min_margin": 0.1,
+      "coverage": 0.775,
+      "selective_accuracy": 0.9354838709677419,
+      "n_decided": 31,
+      "n_abstain": 9,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "physics",
+      "n": 40,
+      "threshold": 0.7,
+      "min_margin": 0.1,
+      "coverage": 0.7,
+      "selective_accuracy": 0.9642857142857143,
+      "n_decided": 28,
+      "n_abstain": 12,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "physics",
+      "n": 40,
+      "threshold": 0.8,
+      "min_margin": 0.1,
+      "coverage": 0.6,
+      "selective_accuracy": 0.9583333333333334,
+      "n_decided": 24,
+      "n_abstain": 16,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "physics",
+      "n": 40,
+      "threshold": 0.9,
+      "min_margin": 0.1,
+      "coverage": 0.425,
+      "selective_accuracy": 0.9411764705882353,
+      "n_decided": 17,
+      "n_abstain": 23,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "stats",
+      "n": 40,
+      "threshold": 0.4,
+      "min_margin": 0.1,
+      "coverage": 0.9,
+      "selective_accuracy": 0.7222222222222222,
+      "n_decided": 36,
+      "n_abstain": 4,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "stats",
+      "n": 40,
+      "threshold": 0.5,
+      "min_margin": 0.1,
+      "coverage": 0.8,
+      "selective_accuracy": 0.75,
+      "n_decided": 32,
+      "n_abstain": 8,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "stats",
+      "n": 40,
+      "threshold": 0.55,
+      "min_margin": 0.1,
+      "coverage": 0.7,
+      "selective_accuracy": 0.8214285714285714,
+      "n_decided": 28,
+      "n_abstain": 12,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "stats",
+      "n": 40,
+      "threshold": 0.6,
+      "min_margin": 0.1,
+      "coverage": 0.475,
+      "selective_accuracy": 0.8947368421052632,
+      "n_decided": 19,
+      "n_abstain": 21,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "stats",
+      "n": 40,
+      "threshold": 0.7,
+      "min_margin": 0.1,
+      "coverage": 0.275,
+      "selective_accuracy": 0.9090909090909091,
+      "n_decided": 11,
+      "n_abstain": 29,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "stats",
+      "n": 40,
+      "threshold": 0.8,
+      "min_margin": 0.1,
+      "coverage": 0.125,
+      "selective_accuracy": 1.0,
+      "n_decided": 5,
+      "n_abstain": 35,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "stats",
+      "n": 40,
+      "threshold": 0.9,
+      "min_margin": 0.1,
+      "coverage": 0.05,
+      "selective_accuracy": 1.0,
+      "n_decided": 2,
+      "n_abstain": 38,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "yamnet",
+      "n": 40,
+      "threshold": 0.4,
+      "min_margin": 0.1,
+      "coverage": 0.975,
+      "selective_accuracy": 0.9230769230769231,
+      "n_decided": 39,
+      "n_abstain": 1,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "yamnet",
+      "n": 40,
+      "threshold": 0.5,
+      "min_margin": 0.1,
+      "coverage": 0.975,
+      "selective_accuracy": 0.9230769230769231,
+      "n_decided": 39,
+      "n_abstain": 1,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "yamnet",
+      "n": 40,
+      "threshold": 0.55,
+      "min_margin": 0.1,
+      "coverage": 0.925,
+      "selective_accuracy": 0.918918918918919,
+      "n_decided": 37,
+      "n_abstain": 3,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "yamnet",
+      "n": 40,
+      "threshold": 0.6,
+      "min_margin": 0.1,
+      "coverage": 0.9,
+      "selective_accuracy": 0.9166666666666666,
+      "n_decided": 36,
+      "n_abstain": 4,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "yamnet",
+      "n": 40,
+      "threshold": 0.7,
+      "min_margin": 0.1,
+      "coverage": 0.85,
+      "selective_accuracy": 0.9705882352941176,
+      "n_decided": 34,
+      "n_abstain": 6,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "yamnet",
+      "n": 40,
+      "threshold": 0.8,
+      "min_margin": 0.1,
+      "coverage": 0.675,
+      "selective_accuracy": 1.0,
+      "n_decided": 27,
+      "n_abstain": 13,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    {
+      "model_name": "yamnet",
+      "n": 40,
+      "threshold": 0.9,
+      "min_margin": 0.1,
+      "coverage": 0.425,
+      "selective_accuracy": 1.0,
+      "n_decided": 17,
+      "n_abstain": 23,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    }
+  ]
+}

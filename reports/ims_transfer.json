@@ -1,0 +1,57 @@
+{
+  "labels": [
+    "healthy",
+    "inner_race",
+    "outer_race",
+    "ball_fault"
+  ],
+  "sample_rate_hz_ims": 20000,
+  "episodes": [
+    {
+      "episode_id": "set1_bearing3",
+      "fault_label": "inner_race",
+      "n_scored": 40,
+      "corr_yamnet_fault_mass": 0.2829268292682927,
+      "corr_physics_fault_mass": 0.08761726078799251,
+      "corr_physics_target_energy": 0.6484052532833022,
+      "corr_rms": 0.7969981238273923
+    },
+    {
+      "episode_id": "set1_bearing4",
+      "fault_label": "ball_fault",
+      "n_scored": 40,
+      "corr_yamnet_fault_mass": -0.07936210131332083,
+      "corr_physics_fault_mass": 0.48255159474671677,
+      "corr_physics_target_energy": 0.46397748592870547,
+      "corr_rms": 0.826641651031895
+    },
+    {
+      "episode_id": "set2_bearing1",
+      "fault_label": "outer_race",
+      "n_scored": 40,
+      "corr_yamnet_fault_mass": 0.18705440900562856,
+      "corr_physics_fault_mass": 0.3088180112570357,
+      "corr_physics_target_energy": 0.7754221388367731,
+      "corr_rms": 0.827392120075047
+    },
+    {
+      "episode_id": "set3_bearing3",
+      "fault_label": "outer_race",
+      "n_scored": 40,
+      "corr_yamnet_fault_mass": -0.18067542213883678,
+      "corr_physics_fault_mass": -0.17354596622889307,
+      "corr_physics_target_energy": -0.14878048780487807,
+      "corr_rms": 0.8091932457786118
+    }
+  ],
+  "gate": {
+    "gate_min_corr": 0.3,
+    "gate_min_fraction": 0.5,
+    "yamnet_pass_fraction": 0.0,
+    "physics_pass_fraction": 0.75,
+    "use_yamnet_in_rl_state": false,
+    "use_physics_in_rl_state": true,
+    "use_classifier_features": true,
+    "note": "Classifier probs/energies added to RL state only if gate passes; HI-only state remains the default when transfer is weak."
+  }
+}

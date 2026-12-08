@@ -1,0 +1,16 @@
+episode_id,condition_id,bearing,rpm,n_steps,duration_hours,path
+xjtu_c1_b1,1,1,2100.0,21,2.0,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c1_b1.csv
+xjtu_c1_b2,1,2,2100.0,27,2.6,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c1_b2.csv
+xjtu_c1_b3,1,3,2100.0,27,2.6,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c1_b3.csv
+xjtu_c1_b4,1,4,2100.0,21,2.0,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c1_b4.csv
+xjtu_c1_b5,1,5,2100.0,9,0.8,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c1_b5.csv
+xjtu_c2_b1,2,1,2250.0,82,8.1,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c2_b1.csv
+xjtu_c2_b2,2,2,2250.0,27,2.6,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c2_b2.csv
+xjtu_c2_b3,2,3,2250.0,89,8.8,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c2_b3.csv
+xjtu_c2_b4,2,4,2250.0,7,0.6000000000000001,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c2_b4.csv
+xjtu_c2_b5,2,5,2250.0,57,5.6000000000000005,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c2_b5.csv
+xjtu_c3_b1,3,1,2400.0,423,42.2,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c3_b1.csv
+xjtu_c3_b2,3,2,2400.0,416,41.5,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c3_b2.csv
+xjtu_c3_b3,3,3,2400.0,62,6.1000000000000005,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c3_b3.csv
+xjtu_c3_b4,3,4,2400.0,253,25.200000000000003,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c3_b4.csv
+xjtu_c3_b5,3,5,2400.0,19,1.8,/home/harish/bearing-yamnet/data/xjtu/episodes/xjtu_c3_b5.csv

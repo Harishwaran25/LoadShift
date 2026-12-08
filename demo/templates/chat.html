@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}LoadShift — chat{% endblock %}
+{% block content %}
+<section class="chat-page chat-page-full">
+  <aside class="chat-intro">
+    <p class="eyebrow">Chat · Nila</p>
+    <h1>Ask Nila anything about the project</h1>
+    <p class="lede">
+      Nila is LoadShift’s local guide — fault detection, maintenance RL, scores, data, and limits.
+      Built by Harishwaran. On other pages, tap the right-side − to open her.
+    </p>
+    <ul class="chat-topics">
+      <li>What LoadShift does (Phase 1 + Phase 2)</li>
+      <li>What the RL decides (replace vs monitor)</li>
+      <li>Accuracy, noise, and transfer results</li>
+      <li>CWRU vs IMS data and honest limits</li>
+    </ul>
+  </aside>
+
+  <div class="chat-panel" aria-label="Project chatbot">
+    <header class="chat-panel-head">
+      <div>
+        <strong>Nila</strong>
+        <span class="chat-status"><i></i> Online · by Harishwaran</span>
+      </div>
+      <span class="chat-panel-tag" id="guide-turn">00</span>
+    </header>
+
+    <div id="chat-log" class="chat-stream" role="log" aria-live="polite"></div>
+
+    <div class="chat-suggest-wrap">
+      <p class="chat-suggest-label">Try asking</p>
+      <div id="chat-chips" class="chat-suggest" aria-label="Suggested questions"></div>
+    </div>
+
+    <form id="chat-form" class="chat-composer" autocomplete="off">
+      <label class="sr-only" for="chat-input">Your question</label>
+      <input id="chat-input" name="message" type="text" maxlength="400" placeholder="Ask any project question…" required />
+      <button type="submit" class="btn primary">Send</button>
+    </form>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='pages/chat.js') }}"></script>
+{% endblock %}

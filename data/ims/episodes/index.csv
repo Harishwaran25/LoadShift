@@ -1,0 +1,10 @@
+episode_id,set_id,bearing,fault_label,is_failure_run,n_steps,duration_hours,path
+set1_bearing3,1,3,inner_race,True,360,827.3922222222222,/home/harish/bearing-yamnet/data/ims/episodes/set1_bearing3.csv
+set1_bearing4,1,4,ball_fault,True,360,827.3922222222222,/home/harish/bearing-yamnet/data/ims/episodes/set1_bearing4.csv
+set2_bearing1,2,1,outer_race,True,164,163.0,/home/harish/bearing-yamnet/data/ims/episodes/set2_bearing1.csv
+set3_bearing3,3,3,outer_race,True,1054,1072.4191666666666,/home/harish/bearing-yamnet/data/ims/episodes/set3_bearing3.csv
+set1_bearing1_healthy,1,1,healthy,False,360,827.3922222222222,/home/harish/bearing-yamnet/data/ims/episodes/set1_bearing1_healthy.csv
+set1_bearing2_healthy,1,2,healthy,False,360,827.3922222222222,/home/harish/bearing-yamnet/data/ims/episodes/set1_bearing2_healthy.csv
+set2_bearing2_healthy,2,2,healthy,False,164,163.0,/home/harish/bearing-yamnet/data/ims/episodes/set2_bearing2_healthy.csv
+set2_bearing3_healthy,2,3,healthy,False,164,163.0,/home/harish/bearing-yamnet/data/ims/episodes/set2_bearing3_healthy.csv
+set3_bearing1_healthy,3,1,healthy,False,1054,1072.4191666666666,/home/harish/bearing-yamnet/data/ims/episodes/set3_bearing1_healthy.csv

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}LoadShift — signals{% endblock %}
+{% block content %}
+<header class="page-head">
+  <div>
+    <p class="eyebrow">Signals</p>
+    <h1>Vibration at one motor load</h1>
+    <p>Shared amplitude scale. Fault traces use 0.007″ defects when available.</p>
+  </div>
+  <label class="control">Load
+    <select id="wave-load">
+      <option value="0">0 HP</option>
+      <option value="1">1 HP</option>
+      <option value="2">2 HP</option>
+      <option value="3">3 HP</option>
+    </select>
+  </label>
+</header>
+<div class="wave-stage" id="wave-grid"></div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='pages/signals.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,83 @@
+{
+  "policy": "rms_threshold",
+  "n_folds": 4,
+  "catch_rate": 0.75,
+  "premature_rate": 0.0,
+  "miss_rate": 0.25,
+  "mean_cost": 12.74025,
+  "mean_lead_time_hours": 4.333333333333333,
+  "folds": [
+    {
+      "holdout": "set1_bearing3",
+      "thresholds": {
+        "rms_high": 0.273035593272188,
+        "rms_low": 0.1706472457951175,
+        "imminent_hours": 24.0,
+        "early_median_rms": 0.068258898318047
+      },
+      "caught": true,
+      "premature": false,
+      "missed": false,
+      "replace_step": 359,
+      "lead_time_hours": 0.0,
+      "total_cost": 0.17950000000000013,
+      "n_steps": 360
+    },
+    {
+      "holdout": "set1_bearing4",
+      "thresholds": {
+        "rms_high": 0.3070350690193514,
+        "rms_low": 0.19189691813709464,
+        "imminent_hours": 24.0,
+        "early_median_rms": 0.07675876725483785
+      },
+      "caught": false,
+      "premature": false,
+      "missed": true,
+      "replace_step": null,
+      "lead_time_hours": null,
+      "total_cost": 50.18,
+      "n_steps": 360
+    },
+    {
+      "holdout": "set2_bearing1",
+      "thresholds": {
+        "rms_high": 0.2904273362186268,
+        "rms_low": 0.18151708513664178,
+        "imminent_hours": 24.0,
+        "early_median_rms": 0.0726068340546567
+      },
+      "caught": true,
+      "premature": false,
+      "missed": false,
+      "replace_step": 161,
+      "lead_time_hours": 2.0,
+      "total_cost": 0.08050000000000006,
+      "n_steps": 162
+    },
+    {
+      "holdout": "set3_bearing3",
+      "thresholds": {
+        "rms_high": 0.31674898082568237,
+        "rms_low": 0.1979681130160515,
+        "imminent_hours": 24.0,
+        "early_median_rms": 0.07918724520642059
+      },
+      "caught": true,
+      "premature": false,
+      "missed": false,
+      "replace_step": 1042,
+      "lead_time_hours": 11.0,
+      "total_cost": 0.520999999999998,
+      "n_steps": 1043
+    }
+  ],
+  "cost_model": {
+    "premature_replace": 10.0,
+    "missed_failure": 50.0,
+    "timely_replace": 0.0,
+    "monitor_step": 0.0005,
+    "lead_hours": 48.0
+  },
+  "stop_interval_hours": 72.0
+}

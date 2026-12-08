@@ -1,0 +1,5 @@
+,healthy,inner_race,outer_race,ball_fault
+healthy,0,0,0,0
+inner_race,0,0,5,7
+outer_race,0,8,0,4
+ball_fault,0,2,2,8

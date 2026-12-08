@@ -1,0 +1,13 @@
+recording_id,load_hp,fault_size_in,true_label,yamnet_pred,physics_pred,yamnet_correct,physics_correct
+IR014_0,0,0.014,inner_race,inner_race,ball_fault,True,False
+IR021_0,0,0.021,inner_race,outer_race,inner_race,False,True
+OR007_6_0,0,0.007,outer_race,inner_race,outer_race,False,True
+OR021_6_0,0,0.021,outer_race,inner_race,outer_race,False,True
+B007_0,0,0.007,ball_fault,inner_race,healthy,False,False
+B014_0,0,0.014,ball_fault,outer_race,ball_fault,False,True
+IR014_1,1,0.014,inner_race,ball_fault,inner_race,False,True
+OR014_6_1,1,0.014,outer_race,outer_race,ball_fault,True,False
+B007_1,1,0.007,ball_fault,ball_fault,outer_race,True,False
+OR014_6_2,2,0.014,outer_race,outer_race,ball_fault,True,False
+Normal_3,3,0.0,healthy,healthy,inner_race,True,False
+OR014_6_3,3,0.014,outer_race,outer_race,ball_fault,True,False

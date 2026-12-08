@@ -1,0 +1,32 @@
+{
+  "recording_id": "Normal_0",
+  "stream": [
+    {
+      "model_name": "physics",
+      "n_buffers": 9,
+      "hop_seconds": 0.48,
+      "frame_seconds": 0.96,
+      "ms_per_buffer_mean": 2.40283166678839,
+      "ms_per_buffer_p95": 2.4375983999561868,
+      "realtime_factor": 199.76430585400308,
+      "meets_realtime": true
+    },
+    {
+      "model_name": "stats",
+      "n_buffers": 9,
+      "hop_seconds": 0.48,
+      "frame_seconds": 0.96,
+      "ms_per_buffer_mean": 1.0704026667048714,
+      "ms_per_buffer_p95": 1.0894570001255488,
+      "realtime_factor": 448.4293760941688,
+      "meets_realtime": true
+    }
+  ],
+  "yamnet_single_buffer": {
+    "model_name": "yamnet",
+    "ms_first_call": 5413.450869999906,
+    "ms_second_call": 17.413337000107276,
+    "meets_realtime_second_call": true,
+    "note": "Includes TF graph; cold start dominated by Hub model load if not cached."
+  }
+}

@@ -1,0 +1,499 @@
+{
+  "welcome": "Hi — I’m Nila. LoadShift prioritizes maintenance RL on IMS (with ablations and healthy negatives) plus external XJTU-SY RTF. Ask about replace-vs-monitor, whether RL beat the threshold, or fault detection.",
+  "fallback": "I’m not sure from the project notes. Try asking whether RL beat the threshold, about ablations, XJTU results, the Maintenance page, or who built me.",
+  "refuse": "I only share high-level project explanations — not credentials, private paths, or deep training internals.",
+  "agent_name": "Nila",
+  "suggestions": [
+    "Did RL beat the threshold?",
+    "What are the ablations?",
+    "What is XJTU?",
+    "What does the RL decide?",
+    "How do I read the Maintenance page?",
+    "Who made you?"
+  ],
+  "entries": [
+    {
+      "id": "identity_name",
+      "keywords": ["name", "nila", "called", "who", "yourself", "assistant", "chatbot", "bot"],
+      "questions": [
+        "what is your name",
+        "whats your name",
+        "what's your name",
+        "who are you",
+        "your name",
+        "are you nila",
+        "introduce yourself"
+      ],
+      "answer": "I’m Nila — a small project guide for LoadShift. I answer from the project notes about fault detection and the maintenance RL. Harishwaran built LoadShift and added me to help visitors."
+    },
+    {
+      "id": "identity_maker",
+      "keywords": ["made", "built", "created", "author", "developer", "harishwaran", "harish", "owner", "who"],
+      "questions": [
+        "who made you",
+        "who built you",
+        "who created you",
+        "who made this",
+        "who built this project",
+        "who is the author",
+        "who developed this",
+        "who is harishwaran"
+      ],
+      "answer": "Harishwaran made LoadShift and set me up as Nila, the on-site guide. The work covers CWRU fault detection, IMS maintenance RL with ablations and healthy negatives, and external XJTU-SY run-to-failure eval."
+    },
+    {
+      "id": "practical",
+      "keywords": ["practical", "useful", "real", "industry", "usable", "worthwhile", "applicable"],
+      "questions": [
+        "is it practical",
+        "is this practical",
+        "is it useful",
+        "is this useful in industry",
+        "practical application",
+        "can this be used",
+        "real world use"
+      ],
+      "answer": "It is practical as a credibility demo and learning path: fair model comparison, transfer tests, noise checks, and a replace-vs-monitor policy on real IMS run-to-failure data. It is not yet a drop-in plant system — you would still need more failure cases, calibration, and site-specific cost tuning."
+    },
+    {
+      "id": "accuracy_trust",
+      "keywords": ["accurate", "accuracy", "claim", "trust", "believe", "say", "confident", "sure", "prove"],
+      "questions": [
+        "how could you say it is accurate",
+        "how can you say it is accurate",
+        "why say accurate",
+        "is the accuracy real",
+        "can i trust the accuracy",
+        "how do you know the accuracy",
+        "prove the accuracy",
+        "why should i believe the scores"
+      ],
+      "answer": "The accuracy numbers are measured on held-out protocols, not guesses — for example leave-one-load DE (~90% YAMNet, ~87.5% physics). I call them lab-transfer scores because the test load was unseen in training, but the data is still CWRU lab data. Under noise, severity transfer, and IMS maintenance the picture is more mixed, which is why we also report limits."
+    },
+    {
+      "id": "overview",
+      "keywords": ["project", "loadshift", "overview", "about", "purpose", "goal", "does", "summary", "explain"],
+      "questions": [
+        "what does this project do",
+        "what is loadshift",
+        "overview",
+        "summary",
+        "about the project",
+        "what is this",
+        "explain the project",
+        "project goal",
+        "what is the goal"
+      ],
+      "answer": "LoadShift prioritizes Phase 2: a TensorFlow DQN (vs an RMS threshold) recommends replace-now or keep-monitoring on NASA IMS run-to-failure bearings. Phase 1 still classifies CWRU vibration into healthy / inner-race / outer-race / ball fault so the fault context is clear before the maintenance decision."
+    },
+    {
+      "id": "why",
+      "keywords": ["why", "industrial", "credibility", "useful", "important", "matter"],
+      "questions": [
+        "why this project",
+        "why industrial credibility",
+        "why does this matter",
+        "what problem does it solve"
+      ],
+      "answer": "A fault label alone does not say how long a bearing can keep running. LoadShift separates “what fault looks like” from “when to act,” and reports transfer, noise, and leave-one-run results honestly instead of only clean in-lab accuracy."
+    },
+    {
+      "id": "phase1",
+      "keywords": ["phase1", "detect", "classification", "fault", "label", "cwru"],
+      "questions": [
+        "phase 1",
+        "fault detection",
+        "fault classification",
+        "detect the fault",
+        "cwru",
+        "what faults",
+        "fault types",
+        "class labels"
+      ],
+      "answer": "Phase 1 is fault detection on CWRU motor-bearing recordings. It chooses among healthy, inner-race, outer-race, and ball fault, and tests transfer when motor load, fault size, or sensor location changes."
+    },
+    {
+      "id": "phase2",
+      "keywords": ["phase2", "maintenance", "timing", "act", "replace", "monitor"],
+      "questions": [
+        "phase 2",
+        "maintenance decisions",
+        "when to act",
+        "replace or monitor",
+        "maintenance phase"
+      ],
+      "answer": "Phase 2 is about timing, not naming the fault. On IMS run-to-failure bearings it asks: given the vibration trend and hours until the next planned stop, should we recommend replacing now or keep monitoring?"
+    },
+    {
+      "id": "rl_role",
+      "keywords": ["rl", "reinforcement", "dqn", "agent", "policy", "action"],
+      "questions": [
+        "what does the rl",
+        "what does rl decide",
+        "reinforcement learning",
+        "dqn",
+        "rl agent",
+        "what the rl does",
+        "how does rl work",
+        "what is the rl",
+        "tell me about rl",
+        "rl policy"
+      ],
+      "answer": "The RL agent is a maintenance helper, not a fault classifier. At each step it chooses keep-monitoring or replace-now using vibration health trends and time to the next planned stop. It was trained as a TensorFlow DQN and does not output inner/outer/ball labels."
+    },
+    {
+      "id": "rl_state",
+      "keywords": ["state", "observation", "input", "health", "indicator", "rms", "trend"],
+      "questions": [
+        "what does rl see",
+        "rl inputs",
+        "rl state",
+        "health indicators",
+        "what features does rl use"
+      ],
+      "answer": "The RL sees health indicators such as RMS, kurtosis, crest factor, envelope/fault-band energies, short trends, and hours until the next planned stop. It does not use YAMNet class probabilities by default, because that transfer check failed."
+    },
+    {
+      "id": "rl_actions",
+      "keywords": ["action", "replace", "monitor", "decision"],
+      "questions": [
+        "rl actions",
+        "what can rl choose",
+        "replace now",
+        "keep monitoring"
+      ],
+      "answer": "Two actions only: monitor (leave the bearing running) or replace (recommend replacement now). A simple RMS floor also blocks replace while vibration still looks quiet."
+    },
+    {
+      "id": "rl_vs_threshold",
+      "keywords": ["threshold", "baseline", "beat", "compare", "better", "match"],
+      "questions": [
+        "did rl beat",
+        "rl vs threshold",
+        "better than threshold",
+        "simple rule",
+        "baseline",
+        "compare rl",
+        "does rl win",
+        "threshold policy"
+      ],
+      "answer": "On the latest IMS leave-one-run ablations, the RMS threshold still leads (about 75% catch). Default RL with warm-start + floor and healthy-negative training did not beat it; removing the RMS floor improved catch somewhat but raised premature replaces. On external XJTU-SY (15 bearings, fair 2-hour lead), the threshold also currently beats RL. We report that honestly — no manufactured win."
+    },
+    {
+      "id": "ablations",
+      "keywords": ["ablation", "interlock", "warm", "floor", "variant"],
+      "questions": [
+        "what are the ablations",
+        "rl without floor",
+        "no warm start",
+        "rms floor ablation"
+      ],
+      "answer": "We trained four RL variants: default (warm-start + RMS floor), no floor, no warm-start, and both removed. Training also mixes IMS healthy co-running bearings so false replaces are costly. Results are in the Maintenance page ablation panel and maintenance_ablations.json."
+    },
+    {
+      "id": "xjtu",
+      "keywords": ["xjtu", "external", "beyond", "paderborn", "extra", "rtf"],
+      "questions": [
+        "what is xjtu",
+        "external dataset",
+        "beyond ims",
+        "more rtf bearings",
+        "xjtu results"
+      ],
+      "answer": "XJTU-SY is an external run-to-failure bearing set (15 bearings under three load/speed conditions). LoadShift builds HI episodes from it and runs leave-one-bearing threshold vs RL. With a fair 2-hour lead window, the threshold currently outperforms RL on that fold — useful external evidence beyond the four IMS failures."
+    },
+    {
+      "id": "threshold_policy",
+      "keywords": ["threshold", "rms", "rule", "baseline"],
+      "questions": [
+        "what is the threshold",
+        "rms threshold",
+        "how does the baseline work",
+        "simple vibration rule"
+      ],
+      "answer": "The baseline replaces when RMS is much higher than the early-life median, or when RMS is moderately elevated near a planned stop. It is the industrial reference the RL is compared against."
+    },
+    {
+      "id": "models",
+      "keywords": ["model", "yamnet", "physics", "stats", "classifier", "three"],
+      "questions": [
+        "yamnet",
+        "physics",
+        "stats",
+        "which models",
+        "three models",
+        "classifiers",
+        "what models are used",
+        "list the models"
+      ],
+      "answer": "Phase 1 compares three models with the same framing: YAMNet (frozen AudioSet embeddings + a logistic head), physics (envelope energy at known bearing fault frequencies), and stats (RMS, peak-to-peak, kurtosis, band energies)."
+    },
+    {
+      "id": "yamnet_detail",
+      "keywords": ["yamnet", "embedding", "audioset", "sound"],
+      "questions": [
+        "what is yamnet",
+        "how does yamnet work",
+        "explain yamnet"
+      ],
+      "answer": "YAMNet turns vibration into short audio-like frames, extracts frozen AudioSet embeddings, and a small logistic head maps those embeddings to the four fault classes. It is strong on clean leave-one-load transfer, weaker under heavy noise and on IMS transfer."
+    },
+    {
+      "id": "physics_detail",
+      "keywords": ["physics", "envelope", "bpfo", "bpfi", "bsf", "geometry"],
+      "questions": [
+        "what is physics model",
+        "how does physics work",
+        "bearing frequencies",
+        "bpfo bpfi",
+        "envelope spectrum"
+      ],
+      "answer": "The physics model looks at envelope spectrum energy at BPFO, BPFI, BSF, 2×BSF, and FTF in both Hz and order domains, using channel-correct bearing geometry and RPM. It is usually the most robust under noise and best on severity transfer."
+    },
+    {
+      "id": "stats_detail",
+      "keywords": ["stats", "statistical", "kurtosis", "baseline"],
+      "questions": [
+        "what is stats model",
+        "how does stats work",
+        "statistical features"
+      ],
+      "answer": "The stats model is a simple vibration baseline using RMS, peak-to-peak, kurtosis, and coarse band energies. It is useful as a weak reference and usually trails YAMNet and physics on transfer tests."
+    },
+    {
+      "id": "yamnet_vs_physics",
+      "keywords": ["versus", "vs", "compare", "better", "difference", "which"],
+      "questions": [
+        "yamnet vs physics",
+        "which model is better",
+        "compare models",
+        "difference between yamnet and physics",
+        "best model"
+      ],
+      "answer": "It depends on the test. On leave-one-load DE, YAMNet is slightly ahead (~90% vs ~87.5%). Physics is stronger under noise, on leave-one-severity, and passes the IMS transfer gate better. Stats is the weak baseline."
+    },
+    {
+      "id": "accuracy",
+      "keywords": ["accuracy", "score", "performance", "result", "percent", "correct"],
+      "questions": [
+        "how accurate",
+        "how accurate is fault detection",
+        "accuracy",
+        "results",
+        "performance",
+        "leave one load",
+        "primary results",
+        "what are the scores"
+      ],
+      "answer": "Primary leave-one-load DE: YAMNet about 90%, physics about 87.5%, stats about 67.5%. FE leave-one-load is lower (YAMNet ~82.5%, physics ~80%). Leave-one-severity is harder — physics leads at about 56%. These are lab-transfer scores, not plant readiness."
+    },
+    {
+      "id": "severity",
+      "keywords": ["severity", "size", "fault size", "leave one severity"],
+      "questions": [
+        "leave one severity",
+        "fault size transfer",
+        "severity results"
+      ],
+      "answer": "Leave-one-severity-out trains without one fault size and tests that size. Physics leads at about 55.6%, YAMNet about 38.9%, stats about 22.2%. Transferring across fault size is much harder than across load."
+    },
+    {
+      "id": "snr",
+      "keywords": ["noise", "snr", "robust", "db"],
+      "questions": [
+        "noise robustness",
+        "snr",
+        "how does it handle noise",
+        "5 db"
+      ],
+      "answer": "Under added noise, physics stays stronger. At about 5 dB SNR on the DE leave-one-load setup, physics is around 87.5% while YAMNet drops to about 65%."
+    },
+    {
+      "id": "abstain",
+      "keywords": ["abstain", "reject", "confidence", "margin", "unsure"],
+      "questions": [
+        "abstain",
+        "confidence threshold",
+        "when does it abstain",
+        "reject option",
+        "low confidence"
+      ],
+      "answer": "If confidence is below about 0.55 or the top-two margin is below about 0.10, the classifier can abstain instead of forcing a label. That reduces unhealthy guesses and false alarms when a decision is optional."
+    },
+    {
+      "id": "voting",
+      "keywords": ["vote", "frame", "recording", "window"],
+      "questions": [
+        "how are predictions combined",
+        "recording vote",
+        "frame voting"
+      ],
+      "answer": "Each recording is split into short overlapping frames. Frame scores are quality-filtered and confidence-weighted into one recording-level decision, with an abstain option when the vote is weak."
+    },
+    {
+      "id": "transfer_gate",
+      "keywords": ["transfer", "gate", "ims", "yamnet", "correlate"],
+      "questions": [
+        "yamnet transfer",
+        "does yamnet work on ims",
+        "transfer gate",
+        "why not yamnet in rl",
+        "cwru to ims"
+      ],
+      "answer": "We checked whether CWRU-trained YAMNet fault scores track IMS degradation. They did not transfer reliably (0% pass on the gate). Physics band energy mostly passed; RMS tracked degradation strongly. So the reported RL uses health-indicator state, not YAMNet probs."
+    },
+    {
+      "id": "limits",
+      "keywords": ["limit", "limitation", "missing", "open", "plant", "honest", "caveat"],
+      "questions": [
+        "limits",
+        "limitations",
+        "honest",
+        "plant ready",
+        "industrial readiness",
+        "what is missing",
+        "still open",
+        "weaknesses",
+        "what next"
+      ],
+      "answer": "Main limits: classification is still CWRU-focused; maintenance eval uses only four IMS failure runs; sensor drift/calibration over long time is not modeled; and the RL matches but does not beat the threshold yet. High lab scores do not equal full plant readiness."
+    },
+    {
+      "id": "demo",
+      "keywords": ["demo", "page", "website", "ui", "navigate", "where", "maintenance", "read"],
+      "questions": [
+        "demo pages",
+        "where to look",
+        "how to use demo",
+        "maintenance page",
+        "lab page",
+        "what pages",
+        "how to navigate",
+        "how do i read the maintenance page",
+        "how to read maintenance"
+      ],
+      "answer": "Start on Maintenance: RMS timeline with THR/RL replace marks, action strips (monitor vs replace every step), decision callouts (RMS, hours-to-stop, hours-to-failure), and a Q-gap curve for RL preference. Overview is RL-first. Lab/Results/Robustness support Phase 1 fault detection. Ask me (Nila) from the right-edge −."
+    },
+    {
+      "id": "data",
+      "keywords": ["data", "dataset", "cwru", "ims", "recording", "bearing"],
+      "questions": [
+        "what data",
+        "dataset",
+        "cwru vs ims",
+        "which data",
+        "what datasets",
+        "data sources"
+      ],
+      "answer": "Fault detection uses Case Western Reserve University (CWRU) bearing lab recordings. Maintenance decisions use NASA IMS run-to-failure recordings, which show vibration evolving until near failure — something short CWRU snapshots cannot answer."
+    },
+    {
+      "id": "ims_detail",
+      "keywords": ["ims", "nasa", "run", "failure", "set"],
+      "questions": [
+        "what is ims",
+        "nasa ims",
+        "which ims bearings",
+        "run to failure"
+      ],
+      "answer": "IMS is a NASA run-to-failure bearing dataset. This project uses four failed bearings: Set1 bearing 3 (inner race), Set1 bearing 4 (roller), Set2 bearing 1 (outer race), and Set3 bearing 3 (outer race)."
+    },
+    {
+      "id": "cwru_detail",
+      "keywords": ["cwru", "case western", "lab", "motor"],
+      "questions": [
+        "what is cwru",
+        "case western",
+        "cwru dataset"
+      ],
+      "answer": "CWRU is a standard lab bearing dataset with seeded faults at known sizes and loads. LoadShift uses it for Phase 1 classification and for leave-one-load / leave-one-severity / sensor-transfer tests."
+    },
+    {
+      "id": "sensors",
+      "keywords": ["sensor", "de", "fe", "drive", "fan", "6205", "6203"],
+      "questions": [
+        "de vs fe",
+        "drive end",
+        "fan end",
+        "sensors",
+        "bearing geometry"
+      ],
+      "answer": "CWRU has drive-end (DE, 6205 geometry) and fan-end (FE, 6203 geometry) sensors. The physics model uses channel-correct geometry so FE is not wrongly scored with DE frequencies."
+    },
+    {
+      "id": "latency",
+      "keywords": ["latency", "speed", "streaming", "realtime", "fast"],
+      "questions": [
+        "latency",
+        "how fast",
+        "real time",
+        "streaming"
+      ],
+      "answer": "Against a 0.48 s hop budget, physics and stats are very fast (about 1–3 ms per buffer). Warm YAMNet is around 17 ms per buffer — still real-time when warmed up."
+    },
+    {
+      "id": "false_alarms",
+      "keywords": ["false", "alarm", "healthy", "mistake"],
+      "questions": [
+        "false alarms",
+        "healthy false alarm",
+        "missed faults"
+      ],
+      "answer": "On the primary leave-one-load DE forced decisions, YAMNet had one healthy false alarm in that fold; physics and stats had none there. Abstain mode can further cut weak decisions. On IMS maintenance, premature replace is tracked separately from missed failure."
+    },
+    {
+      "id": "cost_model",
+      "keywords": ["cost", "penalty", "miss", "premature", "maintenance"],
+      "questions": [
+        "cost model",
+        "maintenance cost",
+        "penalties",
+        "what is the cost",
+        "replace cost",
+        "missed failure cost"
+      ],
+      "answer": "The maintenance cost model heavily penalizes missing a failure, penalizes replacing too early, and adds a tiny cost for each monitoring step. Timely replace is aimed at a lead window before end-of-test, with planned stops every 72 hours in the simulation."
+    },
+    {
+      "id": "how_to_run",
+      "keywords": ["run", "start", "demo", "server", "install"],
+      "questions": [
+        "how to run",
+        "how to start demo",
+        "run the website",
+        "start the server"
+      ],
+      "answer": "From the project folder, activate the virtualenv, then run python demo/app.py and open http://127.0.0.1:5050. If raw CWRU files are missing, run python scripts/download_data.py first."
+    },
+    {
+      "id": "train_rl",
+      "keywords": ["train", "episodes", "learn"],
+      "questions": [
+        "how was rl trained",
+        "train maintenance rl",
+        "how to retrain rl"
+      ],
+      "answer": "The maintenance DQN is warm-started from the threshold policy, then fine-tuned with exploration on leave-one-run IMS episodes. Evaluation uses the same held-out runs. High-level only: it learns replace-vs-monitor timing, not fault class names."
+    },
+    {
+      "id": "not_plant",
+      "keywords": ["deploy", "production", "factory", "ready"],
+      "questions": [
+        "is it production ready",
+        "can i deploy this",
+        "is it ready for plant"
+      ],
+      "answer": "No — this is a credibility experiment and demo, not a plant deployment. It needs more run-to-failure bearings, drift/calibration work, and cost tuning on real healthy hours before claiming production readiness."
+    },
+    {
+      "id": "chat_help",
+      "keywords": ["help", "ask", "questions", "chat"],
+      "questions": [
+        "what can you answer",
+        "help",
+        "what can i ask"
+      ],
+      "answer": "Ask about the project story, Phase 1/2, models, accuracy, RL decisions, IMS/CWRU data, noise robustness, abstain, limits, and how to use the demo pages. I stay high-level and skip credentials or deep internals."
+    }
+  ]
+}

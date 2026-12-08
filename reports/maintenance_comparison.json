@@ -1,0 +1,25 @@
+{
+  "baseline": {
+    "catch_rate": 0.75,
+    "premature_rate": 0.0,
+    "miss_rate": 0.25,
+    "mean_cost": 12.74025,
+    "premature_count": 0
+  },
+  "rl": {
+    "catch_rate": 0.25,
+    "premature_rate": 0.0,
+    "miss_rate": 0.75,
+    "mean_cost": 37.741625,
+    "premature_count": 0,
+    "include_classifier_features": false
+  },
+  "delta": {
+    "catch_rate": -0.5,
+    "premature_rate": 0.0,
+    "mean_cost": 25.001375,
+    "fewer_premature_fraction_vs_baseline": 0.0
+  },
+  "claim_ready": false,
+  "note": "Default RL (warm-start + RMS floor) vs threshold on IMS leave-one-out. See maintenance_ablations.json for no-floor / no-warm-start variants and maintenance_xjtu.json for external XJTU-SY RTF. Does not claim plant generality."
+}

@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}LoadShift — lab{% endblock %}
+{% block content %}
+<header class="page-head">
+  <div>
+    <p class="eyebrow">Lab</p>
+    <h1>Held-out load compare</h1>
+    <p>Train on three loads, test the fourth. Abstain if confidence or margin is weak.</p>
+  </div>
+</header>
+
+<div class="lab-bar">
+  <label class="control grow">Recording
+    <select id="rec-select"></select>
+  </label>
+  <label class="control">Conf ≥
+    <input id="abstain-threshold" type="number" min="0" max="1" step="0.05" value="0.55" />
+  </label>
+  <label class="control">Margin ≥
+    <input id="min-margin" type="number" min="0" max="1" step="0.05" value="0.10" />
+  </label>
+  <button class="btn primary" id="run-btn" type="button">Run</button>
+</div>
+<p class="hint" id="split-hint"></p>
+<p class="agree-line" id="agree-line"></p>
+
+<div class="compare-grid" id="compare-grid" aria-live="polite">
+  <article class="model-pane" id="pane-yamnet">
+    <header><h3>YAMNet</h3><div class="badge" id="badge-yamnet">—</div></header>
+    <p class="pred" id="pred-yamnet">—</p>
+    <div class="bars" id="bars-yamnet"></div>
+  </article>
+  <article class="model-pane" id="pane-physics">
+    <header><h3>Physics</h3><div class="badge" id="badge-physics">—</div></header>
+    <p class="pred" id="pred-physics">—</p>
+    <div class="bars" id="bars-physics"></div>
+  </article>
+  <article class="model-pane" id="pane-stats">
+    <header><h3>Stats</h3><div class="badge" id="badge-stats">—</div></header>
+    <p class="pred" id="pred-stats">—</p>
+    <div class="bars" id="bars-stats"></div>
+  </article>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='pages/lab.js') }}"></script>
+{% endblock %}

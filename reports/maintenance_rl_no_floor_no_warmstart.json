@@ -1,0 +1,155 @@
+{
+  "policy": "dqn_tensorflow",
+  "variant": "rl_no_floor_no_warmstart",
+  "warm_start": false,
+  "use_rms_floor": false,
+  "include_classifier_features": false,
+  "n_healthy_train": 5,
+  "n_folds": 4,
+  "catch_rate": 0.0,
+  "premature_rate": 0.5,
+  "miss_rate": 0.5,
+  "mean_cost": 40.066,
+  "mean_lead_time_hours": 948.9238888888888,
+  "folds": [
+    {
+      "holdout": "set1_bearing3",
+      "caught": false,
+      "premature": false,
+      "missed": true,
+      "false_replace": false,
+      "replace_step": null,
+      "lead_time_hours": null,
+      "total_cost": 50.18,
+      "n_steps": 360,
+      "train_history_tail": [
+        {
+          "episode": 117,
+          "train_reward": -14.108138888888897,
+          "epsilon": 0.37492916666666665
+        },
+        {
+          "episode": 118,
+          "train_reward": -21.329861111111107,
+          "epsilon": 0.37475
+        },
+        {
+          "episode": 119,
+          "train_reward": -30.001,
+          "epsilon": 0.3742125,
+          "val_cost": 0.5244999999999976,
+          "val_caught": true,
+          "val_premature": false,
+          "val_missed": false
+        }
+      ]
+    },
+    {
+      "holdout": "set1_bearing4",
+      "caught": false,
+      "premature": true,
+      "missed": false,
+      "false_replace": false,
+      "replace_step": 4,
+      "lead_time_hours": 825.4286111111111,
+      "total_cost": 30.002,
+      "n_steps": 5,
+      "train_history_tail": [
+        {
+          "episode": 117,
+          "train_reward": -13.127,
+          "epsilon": 0.3541458333333333
+        },
+        {
+          "episode": 118,
+          "train_reward": -30.0005,
+          "epsilon": 0.35378750000000003
+        },
+        {
+          "episode": 119,
+          "train_reward": 11.9935,
+          "epsilon": 0.3512791666666667,
+          "val_cost": 50.527,
+          "val_caught": false,
+          "val_premature": false,
+          "val_missed": true
+        }
+      ]
+    },
+    {
+      "holdout": "set2_bearing1",
+      "caught": false,
+      "premature": false,
+      "missed": true,
+      "false_replace": false,
+      "replace_step": null,
+      "lead_time_hours": null,
+      "total_cost": 50.082,
+      "n_steps": 164,
+      "train_history_tail": [
+        {
+          "episode": 117,
+          "train_reward": -14.108138888888897,
+          "epsilon": 0.3559375
+        },
+        {
+          "episode": 118,
+          "train_reward": -13.06797222222223,
+          "epsilon": 0.3550416666666667
+        },
+        {
+          "episode": 119,
+          "train_reward": -30.002,
+          "epsilon": 0.3541458333333333,
+          "val_cost": 0.5244999999999976,
+          "val_caught": true,
+          "val_premature": false,
+          "val_missed": false
+        }
+      ]
+    },
+    {
+      "holdout": "set3_bearing3",
+      "caught": false,
+      "premature": true,
+      "missed": false,
+      "false_replace": false,
+      "replace_step": 0,
+      "lead_time_hours": 1072.4191666666666,
+      "total_cost": 30.0,
+      "n_steps": 1,
+      "train_history_tail": [
+        {
+          "episode": 117,
+          "train_reward": -14.108138888888897,
+          "epsilon": 0.3559375
+        },
+        {
+          "episode": 118,
+          "train_reward": -13.06797222222223,
+          "epsilon": 0.3550416666666667
+        },
+        {
+          "episode": 119,
+          "train_reward": -30.002,
+          "epsilon": 0.3541458333333333,
+          "val_cost": 50.082,
+          "val_caught": false,
+          "val_premature": false,
+          "val_missed": true
+        }
+      ]
+    }
+  ],
+  "cost_model": {
+    "premature_replace": 10.0,
+    "false_replace": 12.0,
+    "missed_failure": 50.0,
+    "timely_replace": 0.0,
+    "monitor_step": 0.0005,
+    "lead_hours": 48.0,
+    "timely_bonus": 12.0,
+    "survive_bonus": 4.0
+  },
+  "stop_interval_hours": 72.0
+}

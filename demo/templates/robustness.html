@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}LoadShift — robustness{% endblock %}
+{% block content %}
+<header class="page-head">
+  <div>
+    <p class="eyebrow">Robustness</p>
+    <h1>Noise, cost, latency</h1>
+    <p>Where physics separates from transfer learning under dirty conditions.</p>
+  </div>
+</header>
+
+<section class="viz-block">
+  <h2>Accuracy vs SNR</h2>
+  <div id="snr-chart" class="chart-host tall" aria-label="SNR chart"></div>
+  <div class="table-wrap">
+    <table class="data-table" id="snr-table">
+      <thead><tr><th>SNR</th><th>YAMNet</th><th>Physics</th><th>Stats</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="viz-block">
+  <h2>Industry checks</h2>
+  <div class="metric-row" id="industry-grid"></div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='pages/robustness.js') }}"></script>
+{% endblock %}

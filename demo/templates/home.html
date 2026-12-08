@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}LoadShift — overview{% endblock %}
+{% block content %}
+<section class="home-hero home-hero-wide">
+  <div class="home-hero-copy">
+    <p class="brand">LoadShift</p>
+    <h1>RL decides when to replace. Fault labels set the context.</h1>
+    <p class="lede">
+      Phase 2 is the priority: a TensorFlow DQN recommends replace-now vs keep monitoring on IMS run-to-failure bearings.
+      Phase 1 still classifies CWRU faults so you can see what the vibration looks like before the maintenance decision.
+    </p>
+    <div class="cta-row">
+      <a class="btn primary" href="{{ url_for('maintenance') }}">Open maintenance RL</a>
+      <a class="btn" href="{{ url_for('lab') }}">Fault lab</a>
+      <a class="btn" href="{{ url_for('chat') }}">Ask Nila</a>
+    </div>
+    <p class="meta" id="home-meta">Loading…</p>
+  </div>
+  <div class="home-scoreboard" id="home-scoreboard" aria-label="Headline scores">
+    <article class="score-tile">
+      <span class="score-k">Phase 2 · RL catch (IMS)</span>
+      <strong id="score-rl">75%</strong>
+      <span>Matches threshold on 4-run fold</span>
+    </article>
+    <article class="score-tile">
+      <span class="score-k">Phase 1 · leave-one-load DE</span>
+      <strong id="score-yamnet">—</strong>
+      <span>YAMNet accuracy (supporting)</span>
+    </article>
+    <article class="score-tile">
+      <span class="score-k">Physics under noise</span>
+      <strong id="score-physics">—</strong>
+      <span>Best SNR robustness</span>
+    </article>
+  </div>
+</section>
+
+<section class="home-map home-map-wide" aria-label="Sections">
+  <a href="{{ url_for('maintenance') }}" class="map-link">
+    <span class="map-k">01</span>
+    <strong>Maintenance RL</strong>
+    <span>Action strips, replace callouts, Q-gap vs threshold</span>
+  </a>
+  <a href="{{ url_for('lab') }}" class="map-link">
+    <span class="map-k">02</span>
+    <strong>Lab</strong>
+    <span>Three-model held-out fault prediction</span>
+  </a>
+  <a href="{{ url_for('results') }}" class="map-link">
+    <span class="map-k">03</span>
+    <strong>Results</strong>
+    <span>Load, severity, and FE transfer scores</span>
+  </a>
+  <a href="{{ url_for('robustness') }}" class="map-link">
+    <span class="map-k">04</span>
+    <strong>Robustness</strong>
+    <span>Noise, false alarms, latency</span>
+  </a>
+  <a href="{{ url_for('signals') }}" class="map-link">
+    <span class="map-k">05</span>
+    <strong>Signals</strong>
+    <span>Healthy vs fault waveforms on one scale</span>
+  </a>
+  <a href="{{ url_for('chat') }}" class="map-link">
+    <span class="map-k">06</span>
+    <strong>Nila</strong>
+    <span>Ask about RL decisions, accuracy, and limits</span>
+  </a>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='pages/home.js') }}"></script>
+{% endblock %}

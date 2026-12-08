@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}LoadShift — results{% endblock %}
+{% block content %}
+<header class="page-head">
+  <div>
+    <p class="eyebrow">Results</p>
+    <h1>Transfer accuracy</h1>
+    <p id="score-sub">Leave-one-load on drive-end is the primary claim.</p>
+  </div>
+</header>
+
+<section class="viz-block">
+  <h2>Primary protocol · leave-one-load DE</h2>
+  <div id="acc-chart" class="chart-host" aria-label="Accuracy chart"></div>
+  <div class="metric-row" id="score-grid"></div>
+</section>
+
+<section class="viz-block">
+  <h2>Harder protocols</h2>
+  <div id="protocol-chart" class="chart-host" aria-label="Protocol comparison"></div>
+  <div class="metric-row" id="protocol-grid"></div>
+</section>
+
+<section class="viz-block compact">
+  <h2>McNemar vs YAMNet</h2>
+  <div id="mcnemar-box" class="stat-note"></div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='pages/results.js') }}"></script>
+{% endblock %}

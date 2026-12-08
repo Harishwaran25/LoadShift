@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}LoadShift — cases{% endblock %}
+{% block content %}
+<header class="page-head">
+  <div>
+    <p class="eyebrow">Cases</p>
+    <h1>Where YAMNet and physics disagree</h1>
+    <p>Open a row in the lab to inspect scores side by side.</p>
+  </div>
+</header>
+<div class="table-wrap">
+  <table class="data-table" id="diff-table">
+    <thead>
+      <tr>
+        <th>Recording</th><th>Load</th><th>Size</th><th>True</th><th>YAMNet</th><th>Physics</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <p class="hint" id="diff-empty" hidden>No disagreements on the primary protocol.</p>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='pages/cases.js') }}"></script>
+{% endblock %}

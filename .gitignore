@@ -1,0 +1,50 @@
+# Environments / caches
+.venv/
+.local/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# Heavy CWRU raw recordings (re-download with scripts/download_data.py)
+data/raw/*.mat
+data/raw/*.part
+
+# Optional: keep YAMNet embedding cache out of git if regenerating locally
+# (uncomment next line to exclude ~6MB of .npy caches)
+# data/features/*.npy
+
+# Heavy IMS raw (~8GB) — keep only processed episode tables
+data/ims/IMS.zip
+data/ims/IMS.zip.part
+data/ims/IMS/
+data/ims/__MACOSX/
+data/ims/1st_test/
+data/ims/2nd_test/
+data/ims/3rd_test/
+data/ims/4th_test/
+data/ims/1stTest/
+data/ims/2ndTest/
+data/ims/3rdTest/
+data/ims/*.rar
+data/ims/manifest.csv
+
+# Allow processed IMS episode CSVs (needed for /maintenance demo)
+!data/ims/episodes/
+!data/ims/episodes/**
+
+# Heavy XJTU-SY raw (~1–4GB) — keep only processed episode tables
+data/xjtu/raw/
+data/xjtu/**/*.rar
+data/xjtu/**/*.zip
+!data/xjtu/episodes/
+!data/xjtu/episodes/**
+
+# Never commit editor / OS junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}LoadShift{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body data-page="{{ page }}">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="mark" href="{{ url_for('home') }}">LoadShift</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="{{ url_for('home') }}" class="{{ 'is-active' if page=='home' else '' }}">Overview</a>
+      <a href="{{ url_for('signals') }}" class="{{ 'is-active' if page=='signals' else '' }}">Signals</a>
+      <a href="{{ url_for('lab') }}" class="{{ 'is-active' if page=='lab' else '' }}">Lab</a>
+      <a href="{{ url_for('results') }}" class="{{ 'is-active' if page=='results' else '' }}">Results</a>
+      <a href="{{ url_for('robustness') }}" class="{{ 'is-active' if page=='robustness' else '' }}">Robustness</a>
+      <a href="{{ url_for('cases') }}" class="{{ 'is-active' if page=='cases' else '' }}">Cases</a>
+      <a href="{{ url_for('maintenance') }}" class="{{ 'is-active' if page=='maintenance' else '' }}">Maintenance</a>
+      <a href="{{ url_for('chat') }}" class="{{ 'is-active' if page=='chat' else '' }}">Chat</a>
+    </nav>
+  </header>
+  <main class="page">
+    {% block content %}{% endblock %}
+  </main>
+
+  <div id="chat-dock" class="chat-dock is-minimized" aria-live="polite">
+    <button type="button" class="dock-toggle" aria-expanded="false" aria-controls="dock-panel" title="Open Nila">
+      <span class="dock-toggle-mark" aria-hidden="true">−</span>
+      <span class="sr-only">Open Nila chat</span>
+    </button>
+    <section id="dock-panel" class="dock-panel" hidden>
+      <header class="dock-head">
+        <div>
+          <strong>Nila</strong>
+          <span>Right-edge guide · by Harishwaran</span>
+        </div>
+        <button type="button" class="dock-close" aria-label="Minimize chat" title="Minimize">−</button>
+      </header>
+      <div class="dock-log" role="log"></div>
+      <div class="dock-chips" aria-label="Suggested questions"></div>
+      <form class="dock-form" autocomplete="off">
+        <label class="sr-only" for="dock-input">Your question</label>
+        <input id="dock-input" class="dock-input" type="text" maxlength="500" placeholder="Ask Nila about the project…" required />
+        <button type="submit" class="btn primary">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="{{ url_for('static', filename='common.js') }}"></script>
+  <script src="{{ url_for('static', filename='pages/dock.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

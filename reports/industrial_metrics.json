@@ -1,0 +1,134 @@
+{
+  "note": "Forced-decision metrics come from predictions.csv. Abstain curve uses confidence threshold + min margin 0.1.",
+  "forced_decision_costs": {
+    "physics": {
+      "by_true_label": {
+        "healthy": {
+          "n": 4,
+          "recall": 1.0,
+          "misses": 0
+        },
+        "inner_race": {
+          "n": 12,
+          "recall": 0.9166666666666666,
+          "misses": 1
+        },
+        "outer_race": {
+          "n": 12,
+          "recall": 0.6666666666666666,
+          "misses": 4
+        },
+        "ball_fault": {
+          "n": 12,
+          "recall": 1.0,
+          "misses": 0
+        }
+      },
+      "healthy_false_alarms": 0,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy": 0,
+      "fault_missed_as_healthy_rate": 0.0
+    },
+    "stats": {
+      "by_true_label": {
+        "healthy": {
+          "n": 4,
+          "recall": 1.0,
+          "misses": 0
+        },
+        "inner_race": {
+          "n": 12,
+          "recall": 0.5,
+          "misses": 6
+        },
+        "outer_race": {
+          "n": 12,
+          "recall": 0.6666666666666666,
+          "misses": 4
+        },
+        "ball_fault": {
+          "n": 12,
+          "recall": 0.75,
+          "misses": 3
+        }
+      },
+      "healthy_false_alarms": 0,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy": 0,
+      "fault_missed_as_healthy_rate": 0.0
+    },
+    "yamnet": {
+      "by_true_label": {
+        "healthy": {
+          "n": 4,
+          "recall": 0.75,
+          "misses": 1
+        },
+        "inner_race": {
+          "n": 12,
+          "recall": 0.9166666666666666,
+          "misses": 1
+        },
+        "outer_race": {
+          "n": 12,
+          "recall": 1.0,
+          "misses": 0
+        },
+        "ball_fault": {
+          "n": 12,
+          "recall": 0.8333333333333334,
+          "misses": 2
+        }
+      },
+      "healthy_false_alarms": 1,
+      "healthy_false_alarm_rate": 0.25,
+      "fault_missed_as_healthy": 0,
+      "fault_missed_as_healthy_rate": 0.0
+    }
+  },
+  "default_abstain_ops": {
+    "physics": {
+      "n": 40,
+      "threshold": 0.55,
+      "min_margin": 0.1,
+      "coverage": 0.875,
+      "selective_accuracy": 0.8857142857142857,
+      "n_decided": 35,
+      "n_abstain": 5,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    "stats": {
+      "n": 40,
+      "threshold": 0.55,
+      "min_margin": 0.1,
+      "coverage": 0.7,
+      "selective_accuracy": 0.8214285714285714,
+      "n_decided": 28,
+      "n_abstain": 12,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    },
+    "yamnet": {
+      "n": 40,
+      "threshold": 0.55,
+      "min_margin": 0.1,
+      "coverage": 0.925,
+      "selective_accuracy": 0.918918918918919,
+      "n_decided": 37,
+      "n_abstain": 3,
+      "healthy_false_alarm_rate": 0.0,
+      "fault_missed_as_healthy_rate": 0.0,
+      "healthy_false_alarms": 0,
+      "fault_misses": 0
+    }
+  },
+  "defaults": {
+    "abstain_threshold": 0.55,
+    "min_margin": 0.1
+  }
+}

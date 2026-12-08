@@ -1,0 +1,131 @@
+{
+  "levels": [
+    {
+      "snr_db": "clean",
+      "model_name": "yamnet",
+      "correct": 36,
+      "total": 40,
+      "accuracy": 0.9
+    },
+    {
+      "snr_db": "clean",
+      "model_name": "physics",
+      "correct": 35,
+      "total": 40,
+      "accuracy": 0.875
+    },
+    {
+      "snr_db": "clean",
+      "model_name": "stats",
+      "correct": 27,
+      "total": 40,
+      "accuracy": 0.675
+    },
+    {
+      "snr_db": 20,
+      "model_name": "yamnet",
+      "correct": 35,
+      "total": 40,
+      "accuracy": 0.875
+    },
+    {
+      "snr_db": 20,
+      "model_name": "physics",
+      "correct": 35,
+      "total": 40,
+      "accuracy": 0.875
+    },
+    {
+      "snr_db": 20,
+      "model_name": "stats",
+      "correct": 27,
+      "total": 40,
+      "accuracy": 0.675
+    },
+    {
+      "snr_db": 10,
+      "model_name": "yamnet",
+      "correct": 31,
+      "total": 40,
+      "accuracy": 0.775
+    },
+    {
+      "snr_db": 10,
+      "model_name": "physics",
+      "correct": 35,
+      "total": 40,
+      "accuracy": 0.875
+    },
+    {
+      "snr_db": 10,
+      "model_name": "stats",
+      "correct": 28,
+      "total": 40,
+      "accuracy": 0.7
+    },
+    {
+      "snr_db": 5,
+      "model_name": "yamnet",
+      "correct": 26,
+      "total": 40,
+      "accuracy": 0.65
+    },
+    {
+      "snr_db": 5,
+      "model_name": "physics",
+      "correct": 35,
+      "total": 40,
+      "accuracy": 0.875
+    },
+    {
+      "snr_db": 5,
+      "model_name": "stats",
+      "correct": 28,
+      "total": 40,
+      "accuracy": 0.7
+    },
+    {
+      "snr_db": 0,
+      "model_name": "yamnet",
+      "correct": 16,
+      "total": 40,
+      "accuracy": 0.4
+    },
+    {
+      "snr_db": 0,
+      "model_name": "physics",
+      "correct": 32,
+      "total": 40,
+      "accuracy": 0.8
+    },
+    {
+      "snr_db": 0,
+      "model_name": "stats",
+      "correct": 26,
+      "total": 40,
+      "accuracy": 0.65
+    },
+    {
+      "snr_db": -5,
+      "model_name": "yamnet",
+      "correct": 10,
+      "total": 40,
+      "accuracy": 0.25
+    },
+    {
+      "snr_db": -5,
+      "model_name": "physics",
+      "correct": 20,
+      "total": 40,
+      "accuracy": 0.5
+    },
+    {
+      "snr_db": -5,
+      "model_name": "stats",
+      "correct": 23,
+      "total": 40,
+      "accuracy": 0.575
+    }
+  ],
+  "note": "White Gaussian noise added to raw DE channel; leave-one-load DE models."
+}
